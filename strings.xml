@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Temporary Private Gallery</string>
+    <string name="tab_photos">Photos</string>
+    <string name="tab_videos">Videos</string>
+    <string name="add_photos">Add photos</string>
+    <string name="add_videos">Add videos</string>
+    <string name="empty_photos">No photos yet.\nTap “Add photos” to choose some. They are only shown temporarily and are never copied.</string>
+    <string name="empty_videos">No videos yet.\nTap “Add videos” to choose some. They are only shown temporarily and are never copied.</string>
+    <string name="cannot_open">This file can no longer be opened.</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="fullscreen">Fullscreen</string>
+    <string name="video_badge">Video</string>
+    <string name="photo_page">Photo</string>
+</resources>
